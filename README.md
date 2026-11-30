@@ -54,6 +54,17 @@ cmp.doc_width = 60
 cmp.styles.match = "fore:#7aa4e4,bold" -- also menu, selected, text, extra, detail, or a kind: Function, Variable, ...
 ```
 
+every part can be turned off:
+
+```lua
+cmp.auto = false      -- open only on <C-space>, not as you type
+cmp.sources.buffer = false -- also lsp and path
+cmp.details = false   -- bare names, each overload once, and no detail line atop the docs
+cmp.kinds = false     -- no kind column
+cmp.match = false     -- matched letters not lit
+cmp.doc_code = false  -- docs' code in plain text
+```
+
 ### layout
 
 ```text
