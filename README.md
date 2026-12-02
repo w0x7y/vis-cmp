@@ -8,6 +8,10 @@ on stock vis, press `<C-space>` in insert mode to pick from the same sources in 
 
 `co` in lua with lua-language-server: the matched letters lit, each kind in its theme color, and `<C-space>` showing the picked item's docs, its code highlighted
 
+on stock vis (`<C-space>` opening `fzf` pre-filled with the word you typed, no patch needed):
+
+![vis-cmp on stock vis: fzf completion picker with matched letters and colored kinds](screenshots/stock.png)
+
 - sources: the file's language servers through [vis-lspc](https://git.sr.ht/~mcepl/vis-lspc) (without snippets, since vis has no snippet engine), paths after `./`, `~/`, `/` or a folder name, and the buffer's words
 - opens as you type a word or a server's trigger character (`.`, `:`, `->` ...), never on a space; narrows as you type, fuzzy and smartcase, with the server's own order breaking ties
 - nothing is picked at first, so `<Enter>` keeps making new lines until you pick something
