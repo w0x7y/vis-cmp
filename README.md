@@ -30,7 +30,7 @@ in insert mode, while the patched dropdown shows
 
 ### install
 
-needs vis built with lua 5.3 or later. the stock fallback needs `vis-menu`. the dropdown needs `win:text_pos` from [vis-gitsigns' patch](https://github.com/w0x7y/vis-gitsigns/blob/main/patches/text_pos.patch). on arch, [vis-plugins-w0x7y's `pkgbuild/`](https://github.com/w0x7y/vis-plugins-w0x7y/tree/main/pkgbuild) builds it, and on gentoo its [`gentoo/` overlay](https://github.com/w0x7y/vis-plugins-w0x7y/tree/main/gentoo). language servers need vis-lspc in either mode.
+needs vis built with lua 5.3 or later. the stock fallback uses `fzf` (or `vis-menu` if `fzf` is missing). the dropdown needs `win:text_pos` from [vis-gitsigns' patch](https://github.com/w0x7y/vis-gitsigns/blob/main/patches/text_pos.patch). on arch, [vis-plugins-w0x7y's `pkgbuild/`](https://github.com/w0x7y/vis-plugins-w0x7y/tree/main/pkgbuild) builds it, and on gentoo its [`gentoo/` overlay](https://github.com/w0x7y/vis-plugins-w0x7y/tree/main/gentoo). language servers need vis-lspc in either mode.
 
 ```sh
 git clone https://github.com/w0x7y/vis-cmp ~/.config/vis/plugins/vis-cmp
@@ -72,7 +72,6 @@ cmp.doc_code = false  -- docs' code in plain text
 ```text
 init.lua   the menu: sources, typing, keys and drawing
 fuzzy.lua  matching, sorting, snippets and docs text, no vis needed
-test.lua   tests for fuzzy.lua (lua test.lua)
 ```
 
 ### limits
