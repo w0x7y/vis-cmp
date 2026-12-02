@@ -2,6 +2,8 @@
 
 a completion menu for [vis](https://github.com/martanne/vis), like blink.cmp: as you type, it fuzzy-matches the language server's completions (through vis-lspc), paths and the buffer's words, and shows them under the cursor
 
+on stock vis, press `<C-space>` in insert mode to pick from the same sources in `vis-menu`. use its arrow keys and `<Enter>` to choose, or `<Escape>` to cancel. the automatic dropdown and docs panel use the patched build.
+
 ![the menu after typing co in lua: matched letters lit, kinds in their colors, and the picked item's docs beside it](screenshots/menu.png)
 
 `co` in lua with lua-language-server: the matched letters lit, each kind in its theme color, and `<C-space>` showing the picked item's docs, its code highlighted
@@ -15,7 +17,7 @@ a completion menu for [vis](https://github.com/martanne/vis), like blink.cmp: as
 
 ### keys
 
-in insert mode, and only while the menu shows
+in insert mode, while the patched dropdown shows
 
 | key                          | does                                                    |
 | ---------------------------- | ------------------------------------------------------- |
@@ -28,7 +30,7 @@ in insert mode, and only while the menu shows
 
 ### install
 
-needs a vis with `win:text_pos`, from [vis-gitsigns' patch](https://github.com/w0x7y/vis-gitsigns/blob/main/patches/text_pos.patch): on arch, [vis-plugins-w0x7y's `pkgbuild/`](https://github.com/w0x7y/vis-plugins-w0x7y/tree/main/pkgbuild) builds it, and on gentoo its [`gentoo/` overlay](https://github.com/w0x7y/vis-plugins-w0x7y/tree/main/gentoo). on stock vis it shows nothing. language servers need vis-lspc
+needs vis built with lua 5.3 or later. the stock fallback needs `vis-menu`. the dropdown needs `win:text_pos` from [vis-gitsigns' patch](https://github.com/w0x7y/vis-gitsigns/blob/main/patches/text_pos.patch). on arch, [vis-plugins-w0x7y's `pkgbuild/`](https://github.com/w0x7y/vis-plugins-w0x7y/tree/main/pkgbuild) builds it, and on gentoo its [`gentoo/` overlay](https://github.com/w0x7y/vis-plugins-w0x7y/tree/main/gentoo). language servers need vis-lspc in either mode.
 
 ```sh
 git clone https://github.com/w0x7y/vis-cmp ~/.config/vis/plugins/vis-cmp
