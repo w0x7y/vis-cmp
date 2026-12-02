@@ -2,7 +2,7 @@
 
 a completion menu for [vis](https://github.com/martanne/vis), like blink.cmp: as you type, it fuzzy-matches the language server's completions (through vis-lspc), paths and the buffer's words, and shows them under the cursor
 
-on stock vis, press `<C-space>` in insert mode to pick from the same sources in `vis-menu`. use its arrow keys and `<Enter>` to choose, or `<Escape>` to cancel. the automatic dropdown and docs panel use the patched build.
+on stock vis, press `<C-space>` in insert mode to pick from the same sources in `fzf` (with matched letters and kinds in theme colors, or `vis-menu` when `fzf` is missing). use its arrow keys and `<Enter>` to choose, or `<Escape>` to cancel. the automatic dropdown and docs panel use the patched build.
 
 ![the menu after typing co in lua: matched letters lit, kinds in their colors, and the picked item's docs beside it](screenshots/menu.png)
 
